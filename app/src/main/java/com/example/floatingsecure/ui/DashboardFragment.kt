@@ -138,7 +138,7 @@ class DashboardFragment : Fragment() {
         statusCard.addView(restoreBubbleBtn)
 
         val quickGoogleBtn = LinearLayout(ctx).apply {
-            orientation = HORIZONTAL
+            orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
             background = AppTheme.roundedBox(ctx, colors.surface, colors.accent, radiusDp = 16f, strokeWidthDp = 1.5f)
             setPadding(AppTheme.dp(ctx, 16), AppTheme.dp(ctx, 14), AppTheme.dp(ctx, 16), AppTheme.dp(ctx, 14))
@@ -162,7 +162,7 @@ class DashboardFragment : Fragment() {
         }
 
         val googleTextCol = LinearLayout(ctx).apply {
-            orientation = VERTICAL
+            orientation = LinearLayout.VERTICAL
             layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
         }
 
@@ -232,7 +232,7 @@ class DashboardFragment : Fragment() {
         val colors = AppTheme.palette(ctx)
 
         val card = LinearLayout(ctx).apply {
-            orientation = HORIZONTAL
+            orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
             background = AppTheme.roundedBox(ctx, colors.surface, colors.border, radiusDp = 16f)
             setPadding(AppTheme.dp(ctx, 15), AppTheme.dp(ctx, 14), AppTheme.dp(ctx, 15), AppTheme.dp(ctx, 14))
@@ -242,7 +242,7 @@ class DashboardFragment : Fragment() {
         }
 
         val infoCol = LinearLayout(ctx).apply {
-            orientation = VERTICAL
+            orientation = LinearLayout.VERTICAL
             layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
                 marginEnd = AppTheme.dp(ctx, 8)
             }
